@@ -1,7 +1,6 @@
 name = "mahmoodam1"
 main = "_worker.js"
-compatibility_date = "2025-11-04"
-keep_vars = true
+compatibility_date = "2023-10-01"
 
 [[kv_namespaces]]
 binding = "KV"
